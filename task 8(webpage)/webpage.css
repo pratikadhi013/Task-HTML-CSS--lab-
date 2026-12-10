@@ -1,0 +1,106 @@
+*{
+    padding:8px;
+    margin:px;
+    background-color: rgb(245, 245, 245);
+}
+
+  header #search{
+border-style: solid;
+border-width:thin;
+border-radius: 12px;
+border-color:rgba(128, 128, 128, 0.532);
+ background-color: aliceblue;
+ max-width: 100vh;
+ display: flex;
+ }
+ header h2 {
+    background-color:rgb(77, 51, 147);
+    color:whitesmoke;
+    border-radius: 16px;
+    margin: 4px;
+    position: relative;
+    padding-right: 80px;
+ }
+
+ header h2 p {
+    background-color:rgb(77, 51, 147);
+    color:whitesmoke;
+    margin:4px 0 0;
+    font-size: 17px;
+ }
+ header h2 span {
+    background-color:rgb(77, 51, 147);
+    color:whitesmoke;
+    font-size: 16px;
+    color:rgb(6, 201, 6);
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+ }
+  #nav {
+    background-color: rgba(144, 238, 144, 0.267);
+    padding-bottom: 16px;
+    cursor:pointer;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+ }
+
+ #nav a{
+    color:rgb(6, 134, 6);
+    background-color: rgba(144, 238, 144, 0) ;
+    padding:8px;
+    font-size: larger;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    display:inline-block;
+    
+ }
+
+ #nav span {
+    background-color: rgba(144, 238, 144, 0) ;
+    padding-left: 0;
+    font-size: 16px;
+    color: green;
+    text-align: right;
+    display: block;
+    margin-left: auto;
+ }
+
+ main {
+    border:rgba(128, 128, 128, 0.832) solid 2px ;
+    border-radius: 8px;
+ }
+  main span  {
+    color:green;
+    font:18px bolder ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+
+ main section{
+    border: solid 2px rgba(128, 128, 128, 0.832);
+    border-radius: 8px;
+    background-color: rgba(128, 128, 128, 0.167);
+   
+ }
+ main section h2{
+    background-color:transparent ;
+ }
+ main section span{
+    transform: translateY(-110%);
+   display: block;
+   text-align: right;
+   padding-left: 0px;
+   font-size: 17px;
+  background-color:transparent ;
+  color: green;
+ }
+ main section article{
+   border-radius: 16px;
+   margin-top: -16px;
+   border-color: rgba(128, 128, 128, 0.527);
+   border-style: solid;
+   box-sizing:content-box;
+
+ }
