@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+}
+ header nav {
+    background-color: rgba(24, 20, 137, 0.562);
+    display: flex;
+    align-items: center;
+    color: rgb(240, 255, 255);
+    justify-content: space-between;
+    padding-top:18px;
+    padding-bottom: 16px;
+    padding-left: 22px;
+    padding-right: 22px;
+ }
+  nav h1{
+   color: rgb(240, 255, 255);
+   font: 32px ;
+  }
+  nav ul{
+   display: flex;
+   list-style-type: none;
+   gap: 34px;
+  }
+  nav a{
+   text-decoration: none;
+   color: rgb(240, 255, 255);
+   font-size: 18px;
+   font-weight: bold;
+  }
+  nav>ul>li:first-child>a{
+   color: rgba(32, 114, 32, 0.768);
+   text-decoration: underline;
+   font-size: 20px;
+  }
+
+  nav ul li a:hover{
+    color: rgba(32, 114, 32, 0.768);
+   text-decoration: underline;
+   font-size: 26px;
+  }
+ main .center{
+   background-color: rgba(135, 207, 235, 0.23);
+   text-align: center;
+ }
+ main .center h3{
+   color: rgba(32, 114, 32, 0.768);
+   font-weight: bolder;
+   font-size: 18px;
+   padding-top: 18px;
+   padding-bottom: 13px;
+ }
+
+ main .center h1{
+   color:rgba(24, 20, 137, 0.912);
+   font-size: 38px;
+   padding-bottom: 6px;
+ }
+ main .light{
+   opacity: 65%;
+   font-size: 18px;
+   padding-bottom: 12px;
+   line-height:1.2;
+ }
+  main input{
+   border-radius: 12px;
+  border-width:6px;
+  background-color: rgba(32, 114, 32, 0.768);
+  border: none;
+  padding: 10px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgb(240, 255, 255);
+  cursor: pointer;
+  margin-bottom: 18px;
+  font-weight: bold;
+  }
+  main input:hover{
+   font-size: 24px;
+   background-color: rgb(32, 114, 32);
+  }
+  main input:focus{
+   border-style: double;
+border-style:double;
+background-color: rgba(32, 114, 32, 0.415);
+}
+main section{
+   background-color: rgba(8, 71, 187, 0.152);
+}
+main section #head{
+ color:rgba(24, 20, 137, 0.901);
+ padding-left: 22px;
+ font-size:32px;
+ padding-top: 18px;
+}
+main section .topic{
+   opacity: 65%;
+   padding-left: 22px;
+   line-height: 1.2;
+   font-size: 18px;
+   padding-bottom: 18px;
+}
+main section .box{
+   display: flex;
+   padding-left: 22px;
+}
+main section .one{
+   border: 2px solid;
+   padding-left:16px;
+   padding-top: 16px;
+   padding-right: 48px;
+   border-color: rgba(128, 128, 128, 0.689);
+   background-color: transparent;
+
+}
