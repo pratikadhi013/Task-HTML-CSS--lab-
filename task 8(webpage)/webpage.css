@@ -269,6 +269,7 @@ main .ctrl audio {
    max-width: 100%;
    min-width: 0;
    position: static;
+   order: 0;
 
 
 
@@ -308,7 +309,7 @@ main .ctrl .map {
    padding: 12px;
    border: 1px solid rgba(128, 128, 128, 0.588);
    border-radius: 12px;
-   background-color: transparent;
+   background-color: rgba(255, 255, 255, 0.944);
 }
 
 main .ctrl .fb h2,
@@ -316,6 +317,7 @@ main .ctrl .map h2 {
    flex: 0 0 auto;
    margin: 0;
 }
+
 
 main .ctrl .fb iframe,
 main .ctrl .map iframe {
@@ -333,4 +335,51 @@ main .ctrl .map iframe {
   #nav :hover{
    color:rgba(218, 165, 32, 0.556);
    background-color:rgba(192, 192, 192, 0.632);
+  }
+  main .ui{
+     color:rgba(0, 128, 0, 0.789);
+     background-color: transparent;
+     font: 18px bolder;
+     margin-top: 0;
+  }
+  main .fb .hder{
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   margin-bottom: 0
+  }
+  main .ii{
+   color:rgba(0, 128, 0, 0.789);
+   background-color: transparent;
+   font: 18px bolder;
+   margin-top: 0;
+  }
+  main .map .jj{
+   display: flex;
+   align-items:center;
+   justify-content: space-between;
+   margin-bottom: 0;
+  }
+  main .ctrl .pod{
+   margin-bottom: 0;
+   padding-bottom: 0;
+   align-items: center;
+  }
+
+  main .ctrl .ti{
+   color:rgba(0, 128, 0, 0.789);
+   margin-top: 0;
+   padding-top: 0;
+   font: 18px bolder;
+   align-items: center;
+   justify-content: space-between;
+   margin-bottom: 0;
+   display: flex;
+  }
+  main .ctrl .rgt{
+   color: rgba(0, 128, 0, 0.789);;
+   margin-bottom: 0;
+   order: 1;
+   margin-left: auto;
+font: 18px bolder;
   }
