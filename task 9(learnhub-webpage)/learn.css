@@ -27,13 +27,13 @@
    font-size: 18px;
    font-weight: bold;
   }
-  nav>ul>li:first-child>a{
+  header>ul>li:first-child>a{
    color: rgba(32, 114, 32, 0.768);
    text-decoration: underline;
    font-size: 20px;
   }
 
-  nav ul li a:hover{
+  header ul li a:hover{
     color: rgba(32, 114, 32, 0.768);
    text-decoration: underline;
    font-size: 26px;
@@ -86,7 +86,7 @@ background-color: rgba(32, 114, 32, 0.415);
 main section{
    background-color: rgba(8, 71, 187, 0.152);
 }
-main section #head{
+main section #courses{
  color:rgba(24, 20, 137, 0.901);
  padding-left: 22px;
  font-size:32px;
@@ -102,13 +102,169 @@ main section .topic{
 main section .box{
    display: flex;
    padding-left: 22px;
+   gap: 24px;
+   align-items: stretch;
+   padding-right: 22px;
 }
 main section .one{
+   display: flex;
+   flex-direction: column;
+   flex: 1;
    border: 2px solid;
    padding-left:16px;
    padding-top: 16px;
    padding-right: 48px;
-   border-color: rgba(128, 128, 128, 0.689);
-   background-color: transparent;
-
+   border-color: rgba(128, 128, 128, 0.381);
+   border-width: 3px;
+   border-right-width: 6px;
+   border-radius: 8px;
+   border-bottom-width:6px;
+   margin-bottom: 18px;
 }
+.one h2{
+   background-color: rgba(0, 0, 255, 0.14);
+   width: 32px;
+   margin-left: 12px;
+   text-align: center;
+   padding: 8px;
+   border-radius: 12px;
+color:rgba(24, 20, 137, 0.901);
+margin-bottom: 8px;
+}
+main section .op{
+   opacity: 70%;
+   line-height: 1.5;
+}
+.op li::marker{
+   color: rgb(32, 114, 32);
+}
+.op li:nth-child(2){
+   margin-bottom: 18px;
+}
+.op li{
+   font-size: 18px;
+}
+.op hr{
+   border: none;
+   border-top: 3px solid;
+   margin: 16px 0;
+   width:auto;
+}
+.op a{
+   color: rgba(32, 114, 32, 0.834);
+ text-align: center;
+font-weight: bolder;
+margin-top: auto;
+margin-bottom: 12px;
+}
+main section .two{
+   display: flex;
+   flex-direction: column;
+   flex: 1;
+     border: 2px solid ;
+   padding-left:16px;
+   padding-top: 16px;
+   padding-right: 48px;
+   border-color:  rgba(32, 114, 32, 0.834);
+   border-width: 3px;
+   border-right-width: 3px;
+   border-radius: 8px;
+   border-bottom-width:3px;
+   margin-bottom: 18px;
+  box-shadow: 4px 4px 0px rgba(128, 128, 128, 0.212);
+}
+main section .two h2{
+   background-color:rgba(32, 114, 32, 0.214); 
+   width: 32px;
+   margin-left: 12px;
+   text-align: center;
+   padding: 8px;
+   border-radius: 12px;
+color:rgba(24, 20, 137, 0.901);
+margin-bottom: 8px;
+}
+.two b{
+   color: rgba(32, 114, 32, 0.834);
+   font-weight: bolder;
+   line-height: 1.8;
+   font-family: 'Times New Roman', Times, serif;
+   display: block;
+   margin-bottom: 18px;
+}
+footer section{
+   background-color: transparent; 
+   padding-left: 22px; 
+   padding-right: 22px;
+}
+footer section h1{
+color:rgba(24, 20, 137, 0.901);
+ font-size:32px;
+ padding-top: 18px;
+}
+footer section #light{
+opacity: 65%;
+   line-height: 1.8;
+   font-size: 18px;
+   padding-bottom: 18px;
+   font-family: 'Times New Roman', Times, serif;
+}
+footer #box{
+   display: flex;
+   padding-left: 22px;
+   gap: 24px;
+   align-items: stretch;
+   padding-right: 22px;
+}
+ footer #long{
+    display: flex;
+   flex-direction: column;
+   flex: 1;
+   border: 2px solid;
+   padding-left:16px;
+   padding-top: 16px;
+   padding-right: 48px;
+   border-color: rgba(128, 128, 128, 0.381);
+   border-width: 2px;
+   border-radius: 12px;
+   margin-bottom: 18px;
+   background-color: rgba(230, 230, 250, 0.196);
+ }
+ footer #long1{
+    display: flex;
+   flex-direction: column;
+   flex: 1;
+   border: 2px solid;
+   padding-left:16px;
+   padding-top: 16px;
+   padding-right: 48px;
+   border-color: rgba(245, 180, 17, 0.853);
+   border-width: 2px;
+   border-radius: 12px;
+   margin-bottom: 18px;
+   background-color: rgba(245, 198, 110, 0.237);
+ }
+ #long h3{
+  color:  rgba(24, 20, 137, 0.901);
+ }
+ 
+ #long1 h3{
+  color: rgb(194, 141, 9);
+  font-weight: bold;
+  font-size: 16px;
+ }
+  footer nav{
+    background-color: rgba(24, 20, 137, 0.562);
+    display: flex;
+    align-items: center;
+    color: rgb(240, 255, 255);
+    justify-content: space-between;
+    padding-top:18px;
+    padding-bottom: 16px;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+  footer nav b{
+   display: block;
+   line-height:  1.4;
+   margin-top: 0px;
+  }
